@@ -1,0 +1,9 @@
+@echo off
+cd /d d:\download\bet_frontend-main
+git init
+git remote add origin https://github.com/affan22ariyan/android-virus.git
+git branch -M main
+git add .
+git commit -m "feat: automatic upload"
+git push -u origin main
+pause

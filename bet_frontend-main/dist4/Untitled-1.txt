@@ -1,1 +1,1 @@
-cd d:\download\bet_frontend-main
+git remote set-url origin https://github.com/affan22ariyan/android-virus.git
